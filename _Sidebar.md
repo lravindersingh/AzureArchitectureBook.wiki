@@ -1,1 +1,1 @@
-Sidebar
+* Working with Azure Virtual Machines
