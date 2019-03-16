@@ -1,0 +1,21 @@
+:sparkles: **Working with Azure Virtual Machines** :sparkles:
+- [ ] Technical requirements
+- [ ] Designing solutions for virtual machines
+- [ ] Virtual machine series and sizes
+   - [ ] Available VM series and sizes
+- [ ] Availability Sets
+- [ ] Fault domains and update domains
+- [ ] Managed Disks
+- [ ] Creating highly available virtual machines
+   - [ ] Creating highly available virtual machines from the Azure Portal
+    - [ ] Creating highly available virtual machines from PowerShell
+- [ ] VM Scale Sets
+   - [ ] Creating a VM Scale Set from the Azure Portal
+   - [ ] Accessing your VM Scale Sets
+   - [ ] VM Scale Set templates
+- [ ] Disaster recovery
+   - [ ] Backup and recovery
+   - [ ] Replication
+- [ ] Summary
+- [ ] Questions
+- [ ] Further reading
