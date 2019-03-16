@@ -1,4 +1,10 @@
 :sparkles: **Working with Azure Virtual Machines** :sparkles:
+> how to design VM deployments using Availability Sets, fault domains, and update domains. <br/>
+> how to create an Availability Set from the Azure Portal, as well as from Azure PowerShell <br/>
+> how to design and manage VM Scale Sets from the Azure Portal. <br/>
+
+
+
 - [ ] Technical requirements
 - [ ] Designing solutions for virtual machines
 - [ ] Virtual machine series and sizes
