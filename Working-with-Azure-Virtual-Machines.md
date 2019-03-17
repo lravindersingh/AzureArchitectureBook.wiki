@@ -50,9 +50,14 @@ Azure Load Balancer and Azure Autoscaling is added, along with a virtual network
 [Simple deployment of a VM Scale Set of Linux VMs with a jumpbox](https://github.com/Azure/azure-quickstart-templates/tree/master/201-vmss-linux-jumpbox)  <br/>
 [Windows VM Scale Set with Application Gateway Integration](https://github.com/Azure/azure-quickstart-templates/tree/master/201-vmss-windows-app-gateway)  <br/>
 
-- [ ] Disaster recovery
-   - [ ] Backup and recovery
-   - [ ] Replication
-- [ ] Summary
-- [ ] Questions
-- [ ] Further reading
+## Disaster recovery
+### Backup and recovery
+The service can back up files, folders, VMs, applications, workloads, system states, and volumes.
+Azure Backup consists of the following backup components:
+* Azure Backup (MARS) agent:
+* Protection for system center Data Protection Manager (DPM) servers: 
+* Azure Backup Server
+* Azure IaaS VM backup
+The prerequisites for backing up virtual machines are described in detail in the following article: https://docs.microsoft.com/en-us/azure/backup/backup-azure-arm-vms-prepare.
+
+### Replication
