@@ -15,7 +15,7 @@
 |**Memory optimized**| |These VMs have a high memory-to-CPU ratio and are suitable for **relational database servers**, medium to large caches, and in-memory analytics.|
 |**Storage optimized**||These VMs have high disk throughput and IO and are suitable for ***big data, SQL, and NoSQL databases***.|
 |**GPU**||These VMs are targeted for heavy graphic rendering and ***video editing, deep learning applications, and machine learning*** model training. These VMs are available with single or multiple GPUs. |
-|**High-performance compute **|| These are the fastest VMs available. They offer the most **powerful CPU with optional high-throughput network interfaces (RDMA)**.||
+|**High-performance compute**|| These are the fastest VMs available. They offer the most **powerful CPU with optional high-throughput network interfaces (RDMA)**.||
 
 * [Windows](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes)
 * [Linux](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/sizes?toc=%2fazure%2fvirtual-machines%2flinux%2ftoc.json)
@@ -30,11 +30,15 @@ Fault domains (3 Racks): ![When spreading your VMs over fault domains, your VMs 
 update domains (5 Update domain): ![Update domains are useful in the case of an OS or host update. When you spread your VMs across multiple update domains, one domain will be updated and rebooted while the others remain accessible. ](https://learning.oreilly.com/library/view/architecting-microsoft-azure/9781788991735/assets/f93ad0fd-5a40-408a-9a98-d035d6457e87.jpg)
 
 ## Creating highly available virtual machines
-VMs can only be added to an an Availability Set by creation. When you want to add existing VMs to an Availability Set, this will result in recreating your VMs. This is something to be aware of when designing your solutions.
+VMs can only be added to an Availability Set by creation. When you want to add existing VMs to an Availability Set, this will result in recreating your VMs. This is something to be aware of when designing your solutions.
 
-   - [ ] Creating highly available virtual machines from the Azure Portal
-    - [ ] Creating highly available virtual machines from PowerShell
-- [ ] VM Scale Sets
+## VM Scale Sets
+VM Scale Sets are used for deploying multiple VMs at once, where keeping all of your VMs in sync is key.
+Azure Load Balancer and Azure Autoscaling is added, along with a virtual network and a public IP
+
+![When creating a scale set, a couple of artifacts are created for you automatically. As well as the number of VMs you have specified being added to the set, an Azure Load Balancer and Azure Autoscaling is added, along with a virtual network and a public IP](https://learning.oreilly.com/library/view/architecting-microsoft-azure/9781788991735/assets/64933d23-99da-41c1-81a5-67c7047b130a.png)
+
+
    - [ ] Creating a VM Scale Set from the Azure Portal
    - [ ] Accessing your VM Scale Sets
    - [ ] VM Scale Set templates
