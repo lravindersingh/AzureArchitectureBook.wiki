@@ -37,11 +37,19 @@ VM Scale Sets are used for deploying multiple VMs at once, where keeping all of 
 Azure Load Balancer and Azure Autoscaling is added, along with a virtual network and a public IP
 
 ![When creating a scale set, a couple of artifacts are created for you automatically. As well as the number of VMs you have specified being added to the set, an Azure Load Balancer and Azure Autoscaling is added, along with a virtual network and a public IP](https://learning.oreilly.com/library/view/architecting-microsoft-azure/9781788991735/assets/64933d23-99da-41c1-81a5-67c7047b130a.png)
+### Creating a VM Scale Set from the Azure Portal
+#### Accessing your VM Scale Sets
+* Connect to VM instances using RDP or SSH
+* Connect to VM instances using a jumpbox:
+* Connect to VM instances using NAT rules
+* Distribute incoming traffic using load balancing:
 
+### VM Scale Set templates
+[Simple deployment of a VM Scale Set of Windows VMs behind a load balancer with NAT rules](https://github.com/Azure/azure-quickstart-templates/tree/master/201-vmss-windows-nat) <br/>
+[Simple deployment of a VM Scale Set of Linux VMs behind a load balancer with NAT rules](https://github.com/Azure/azure-quickstart-templates/tree/master/201-vmss-linux-nat)  <br/>
+[Simple deployment of a VM Scale Set of Linux VMs with a jumpbox](https://github.com/Azure/azure-quickstart-templates/tree/master/201-vmss-linux-jumpbox)  <br/>
+[Windows VM Scale Set with Application Gateway Integration](https://github.com/Azure/azure-quickstart-templates/tree/master/201-vmss-windows-app-gateway)  <br/>
 
-   - [ ] Creating a VM Scale Set from the Azure Portal
-   - [ ] Accessing your VM Scale Sets
-   - [ ] VM Scale Set templates
 - [ ] Disaster recovery
    - [ ] Backup and recovery
    - [ ] Replication
